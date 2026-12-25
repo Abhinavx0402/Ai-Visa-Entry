@@ -5,7 +5,7 @@
 | Document Information | Details |
 |---|---|
 | Product Name | AI Visa & Entry Requirement Navigator |
-| Prepared By | Dipti Priya |
+| Prepared By | Abhinav Kumar Jaiswal|
 | Version | 1.0 |
 | Date | 25 December 2026 |
 | Document Status | Draft – Pending Approval |
